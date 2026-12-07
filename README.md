@@ -1,4 +1,3 @@
-# Hi, I'm Gisoo Daviran 👋
 
 **Experimental materials researcher** | Ph.D. in Civil Engineering (Minor: Materials Science), Clemson University
 
